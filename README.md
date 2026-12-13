@@ -1,5 +1,5 @@
 # rust-proj
-
+Setup and run rust programs.
 ## Install Rust
 
 Install Rust with the official [rustup instructions](https://www.rust-lang.org/tools/install):
@@ -27,3 +27,5 @@ cargo run
 ```
 
 This builds and runs the app, which prints `Hello, Joy!`.
+
+![Running rust-proj in VS Code](assets/01_run_pic.png)
